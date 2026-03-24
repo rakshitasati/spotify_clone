@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica;
+}
+
+body {
+    display: flex;
+    margin: 0;
+    background-color:black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sidebar{
+    background: black;
+    width: 900px;
+    color: white;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    padding: 10px;
+}
+.sidebarnav{
+    background-color: #181818;
+    border-radius: 10px;
+    padding: 20px 10px;
+    margin-bottom: 10px;
+}
+.sidebarnav.logo{
+   width: 100px;
+}
+.sidebarnav.logo img{
+ width:50px;
+ max-width: 100%;
+ margin-left: 0;
+}
+.sidebarnav ul{
+    list-style: none;
+}
+.sidebarnav ul li{
+    padding: 10px 20px;
+}
+.sidebarnav ul li a:hover{
+   color:bisque;
+}
+.sidebarnav ul li a{
+    text-decoration: none;
+    color:whitesmoke;
+    font-size: 16px;
+    font-weight: 600;
+}
+.sidebarnav ul li a i{
+    font-size: 20px;
+    margin-right: 10px;
+}
+.Library::after{
+  content: '+';
+  float: right;
+  font-size: 15px;
+}
+.create playlist {
+    padding: 30px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.scrollbar{
+    height: 150px;
+    overflow-y: auto;
+}
+.scrollbar ::-webkit-scrollbar{
+    background:transparent;
+}
+.createplaylist{
+     margin: 10px 10px;
+}
+.createplaylist button{
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 0;
+    outline: 0;
+    font-weight: 600px;
+    margin-bottom: 10px;
+}
+.last ul{
+    padding: 0 15px;
+     margin-top: 25px;
+}
+.last ul li{
+    padding: 0 13px;
+    padding-bottom: 5px;
+}
+.last ul li a{
+    text-decoration: none;
+    color:rgb(123, 119, 102);
+    font-size:  15px;
+    font-weight: 500;
+    margin: 0 5px;
+}
+.last ul li a:hover{
+    text-decoration:underline;
+    color: aliceblue;
+    
+}
+
+.mainsection {
+
+   background: #181818;
+    margin-left: 0px;
+    overflow: auto;
+}
+.mainsection .nav-right{
+    padding: 20px 30px;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    background: rgb(39, 39, 39);
+}
+
+.mainsection .nav-right button{
+    background: transparent;
+    border: 0;
+    outline: 0;
+}
+
+.mainsection .nav-right .previewbutton i{
+   color: white;
+   font-size: 20px;
+}
+.nav-right .loginbutton .signup{
+    color: grey;
+    font-size: 20px;
+    font-weight: 600;
+    margin-right: 30px;
+}
+.nav-right .loginbutton .signup:hover{
+    color: white;
+}
+.nav-right .loginbutton .login{
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+    background: white;
+    padding: 20px 20px;
+    border-radius: 30px;
+}
+.nav-right .loginbutton .login:hover{
+   background: rgb(195, 183, 183);
+}
+.content{
+    padding: 20px 40px;
+}
+.content .rows{
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+.content .rows .row1{
+    min-width: 120px;
+    background-color:#181818(56, 55, 55);
+    width: 190px;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 15px;
+}
+.content .rows .row1 img{
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+.content .artist-row{
+    display: flex;
+    margin-top: 50px;
+    gap: 20px;
+}
+.content .artist-row .artist{
+    min-width: 300px;
+    background-color:#181818(49, 48, 48);
+    width: 190px;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 15px;
+}
+
